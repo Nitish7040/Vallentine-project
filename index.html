@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be my Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="valentine-container">
+        <div class="valentine-card" id="mainCard">
+            <div class="emoji-container">
+                <span class="cat-emoji">😺</span>
+                <span class="heart-emoji">💗</span>
+            </div>
+            
+            <h1 class="valentine-question">
+                Will you be my Valentine?
+            </h1>
+
+            <div class="buttons-container">
+                <button id="yesButton" class="yes-button">
+                    Yes
+                </button>
+
+                <button id="noButton" class="no-button">
+                    No
+                </button>
+            </div>
+
+            <p class="shy-text">
+                *"No" seems a bit shy 😶*
+            </p>
+        </div>
+
+        <!-- Success Screen (Hidden by default) -->
+        <div class="valentine-card success-card" id="successCard" style="display: none;">
+            <div class="emoji-container">
+                <span class="cat-emoji">😺</span>
+                <span class="heart-emoji">💗</span>
+            </div>
+            
+            <h1 class="valentine-question" style="margin-bottom: 20px;">
+                Will you be my Valentine?
+            </h1>
+            
+            <h2 class="yay-text">YAY! 🎉</h2>
+            
+            <div class="celebration-gif">
+                <img 
+                    src="./Gif.gif" 
+                    alt="Celebration Dancing Cat"
+                >
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
